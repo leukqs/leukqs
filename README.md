@@ -15,17 +15,6 @@
 
 ---
 
-<div align="center">
-
-<!-- Spider-Gwen ve Spider-Man yan yana gif -->
-<img src="https://media.giphy.com/media/l3vR5lkfXG1AEu692/giphy.gif" width="180" title="Spider-Gwen"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif" width="180" title="Spider-Man"/>
-
-</div>
-
----
-
 ## �️ Hakkımda
 
 ```js
