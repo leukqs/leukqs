@@ -22,13 +22,13 @@
 const abdullah = {
   ad:          "Abdullah",
   yaş:         20,
-  konum:       "Konya, Türkiye 🇹🇷",
-  rol:         "Discord Bot Geliştiricisi 🤖",
+  konum:       "Konya",
+  rol:         "Discord Bot Geliştiricisi ",
   diller:      ["JavaScript", "TypeScript", "Python"],
   uzmanlik:    "Discord.js ile özel bot geliştirme",
-  hedef:       "Her projede bir öncekinden daha iyi olmak 🕷️",
-  hobiler:     ["Kod yazmak ⚡", "Müzik dinlemek 🎵", "Oyun oynamak 🎮"],
-  eğlenceFakta: "Spider-Man: Across the Spider-Verse'ü 3 kez izledim 🕸️",
+  hedef:       "Her projede bir öncekinden daha iyi olmak",
+  hobiler:     ["Kod yazmak", "Müzik dinlemek", "Oyun oynamak"],
+  eğlenceFakta: "Valorant",
   çalışıyor:   true,
   öğreniyor:   ["Rust 🦀", "Go 🐹"],
 };
